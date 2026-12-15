@@ -1,3 +1,4 @@
+// cart.js - Thendral Organics shopping cart (written by the freelancer)
 const cart = [];
 
 function addToCart(product) {
@@ -13,6 +14,7 @@ function addToCart(product) {
 function removeFromCart(id) {
   const index = cart.findIndex(item => item.id === id);
   cart.splice(index);
+  renderCart();
 }
 
 function getCartTotal() {
