@@ -161,3 +161,18 @@ body {
     grid-template-columns: repeat(4, 1fr);
   }
 }
+/* Selected and out-of-stock styles - AI-assisted (Claude), checked by me */
+#filter-buttons button[aria-pressed="true"] {
+  color: white;
+  background-color: var(--green);
+}
+
+.stock-label {
+  font-weight: bold;
+  color: #B71C1C;
+}
+
+.add-button:disabled {
+  background-color: #595959;
+  cursor: not-allowed;
+}
