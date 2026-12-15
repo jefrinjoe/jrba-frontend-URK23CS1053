@@ -37,6 +37,9 @@ function createCard(product) {
 
   const button = createElementWithText("button", "add-button", "Add to cart");
   button.type = "button";
+  button.addEventListener("click", function () {
+    addToCart(product);
+  });
 
   if (!product.inStock) {
     card.append(createElementWithText("p", "stock-label", "Out of stock"));
