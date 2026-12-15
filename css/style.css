@@ -176,3 +176,12 @@ body {
   background-color: #595959;
   cursor: not-allowed;
 }
+/* Keyboard focus - AI-assisted (Claude), checked by me */
+:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 3px;
+}
+
+.site-header a:focus-visible {
+  outline-color: white;
+}

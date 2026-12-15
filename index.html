@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thendral Organics – Shop</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -22,7 +23,7 @@
       </ul>
     </nav>
 
-    <p class="cart-summary">
+    <p class="cart-summary" aria-live="polite" aria-atomic="true">
       Cart: <span id="cart-count">0</span> items | <span id="cart-total">₹0.00</span>
     </p>
   </header>
@@ -46,15 +47,15 @@
       </div>
 
       <div id="filter-buttons">
-        <button type="button">All</button>
-        <button type="button">Millets</button>
-        <button type="button">Oils</button>
-        <button type="button">Spices</button>
-        <button type="button">Snacks</button>
+        <button type="button" aria-pressed="true">All</button>
+        <button type="button" aria-pressed="false">Millets</button>
+        <button type="button" aria-pressed="false">Oils</button>
+        <button type="button" aria-pressed="false">Spices</button>
+        <button type="button" aria-pressed="false">Snacks</button>
       </div>
 
-      <p id="status"></p>
-      <p id="result-count"></p>
+      <p id="status" aria-live="polite"></p>
+      <p id="result-count" aria-live="polite"></p>
 
       <div id="product-grid"></div>
     </section>
